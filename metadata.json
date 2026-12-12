@@ -1,0 +1,8 @@
+{
+  "name": "FindBack",
+  "description": "FindBack is a community Lost and Found platform to report, search, verify, and reunite lost or found belongings quickly with admin moderation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

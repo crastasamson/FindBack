@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+:root {
+  --background: #EEF6FB;
+  --foreground: #0F172A;
+  --card: rgba(255, 255, 255, 0.72);
+  --card-foreground: #0F172A;
+  --primary: #0284C7;
+  --primary-hover: #0369A1;
+  --primary-foreground: #FFFFFF;
+  --muted: rgba(241, 245, 249, 0.78);
+  --muted-foreground: #64748B;
+  --accent: rgba(224, 242, 254, 0.85);
+  --border: rgba(255, 255, 255, 0.78);
+  --lost: #EA580C;
+  --lost-soft: #FFEDD5;
+  --found: #0D9488;
+  --found-soft: #CCFBF1;
+  --warning: #D97706;
+  --warning-soft: #FEF3C7;
+  --gradient-hero: linear-gradient(135deg, rgba(219, 234, 254, 0.82) 0%, rgba(224, 231, 255, 0.78) 48%, rgba(204, 251, 241, 0.82) 100%);
+  --gradient-page: radial-gradient(circle at 12% 10%, #DBEAFE 0%, transparent 42%),
+    radial-gradient(circle at 88% 18%, #CCFBF1 0%, transparent 40%),
+    radial-gradient(circle at 75% 78%, #E0E7FF 0%, transparent 45%),
+    linear-gradient(180deg, #F0F9FF 0%, #F4F8FC 48%, #ECFDF5 100%);
+  --shadow-card: inset 0 1px 1px rgba(255, 255, 255, 0.92),
+    0 8px 30px -12px rgba(2, 132, 199, 0.16),
+    0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-image: var(--gradient-page);
+    background-attachment: fixed;
+    background-color: var(--background);
+    color: var(--foreground);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.bg-hero {
+  background-image: var(--gradient-hero);
+}
+
+.liquid-glass {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.74) 0%, rgba(255, 255, 255, 0.52) 100%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  backdrop-filter: blur(18px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.95),
+    0 10px 30px -14px rgba(14, 116, 144, 0.18),
+    0 2px 6px rgba(15, 23, 42, 0.04);
+}
+
+.liquid-glass-strong {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.84) 0%, rgba(240, 249, 255, 0.64) 100%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 1),
+    0 14px 36px -14px rgba(2, 132, 199, 0.22),
+    0 3px 10px rgba(15, 23, 42, 0.05);
+}
+
+.liquid-pill {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.85) 0%, rgba(255, 255, 255, 0.58) 100%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
+  backdrop-filter: blur(12px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-card);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
